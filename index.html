@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Notice Board</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<h1>📢 Digital Notice Board</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="add-notice.html">Add Notice</a>
+<a href="about.html">About</a>
+</nav>
+</header>
+
+<section class="controls">
+<input type="text" id="search" placeholder="Search notices...">
+
+<select id="categoryFilter">
+<option value="All">All Categories</option>
+<option value="Academic">Academic</option>
+<option value="Events">Events</option>
+<option value="Sports">Sports</option>
+<option value="Career">Career</option>
+</select>
+</section>
+
+<div id="noticeContainer" class="notice-container"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

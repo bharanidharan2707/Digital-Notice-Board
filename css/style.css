@@ -1,0 +1,133 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.controls{
+display:flex;
+justify-content:center;
+gap:15px;
+padding:20px;
+flex-wrap:wrap;
+}
+
+.controls input,
+.controls select{
+padding:10px;
+width:250px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.notice-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 8px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#0d6efd;
+margin-bottom:10px;
+}
+
+.badge{
+display:inline-block;
+background:#0d6efd;
+color:white;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+margin-bottom:10px;
+}
+
+.date{
+font-size:13px;
+color:gray;
+margin-bottom:10px;
+}
+
+.delete-btn{
+background:#dc3545;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.form-container{
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+form{
+background:white;
+padding:25px;
+border-radius:10px;
+width:400px;
+box-shadow:0 4px 8px rgba(0,0,0,.1);
+}
+
+form input,
+form select,
+form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+form textarea{
+height:120px;
+resize:none;
+}
+
+form button{
+width:100%;
+padding:12px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.about{
+padding:40px;
+text-align:center;
+}
